@@ -3,4 +3,6 @@
 .venv/
 venv/
 __pycache__/
-*.pyc
+*.pycbenchmark
+test_kernel
+*.o*.wav
