@@ -5,7 +5,7 @@
 int gemm_sparse_openmp(const float *a, const sparse_weights *w, float *c, size_t m)
 {
 
-#pragma omp parallel for
+    #pragma omp parallel for
     for (size_t i = 0; i < m; ++i)
         for (size_t g = 0; g < w->n / 4; ++g) {
             float acc[4] = {0.0f, 0.0f, 0.0f, 0.0f};
@@ -17,8 +17,7 @@ int gemm_sparse_openmp(const float *a, const sparse_weights *w, float *c, size_t
                     float av = a[i * w->k + k0 + r];
 
                     for (size_t col = 0; col < 4; ++col)
-                        acc[col] += av *
-                            w->block_values[16 * p + 4 * r + col];
+                        acc[col] += av * w->block_values[16 * p + 4 * r + col];
                 }
             }
 
