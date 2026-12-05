@@ -1,0 +1,113 @@
+{
+  "model_name": "huawei-noah/TinyBERT_General_4L_312D",
+  "strategy": "tiny_gatekeeper_cnn",
+  "labels": [
+    "other",
+    "supported"
+  ],
+  "train_samples": 800,
+  "test_samples": 200,
+  "epochs": 15,
+  "batch_size": 16,
+  "learning_rate": 0.002,
+  "max_length": 64,
+  "seed": 42,
+  "pytorch_train_accuracy": 100.0,
+  "pytorch_test_accuracy": 94.5,
+  "onnx_fp32_test_accuracy": 94.5,
+  "onnx_fp32_size_bytes": 38192738,
+  "final_test_loss": 0.4636669443687424,
+  "epoch_metrics": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6897950780391693,
+      "test_loss": 0.6795799493789673,
+      "test_accuracy": 60.5
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4377974992990494,
+      "test_loss": 0.5932756376266479,
+      "test_accuracy": 74.0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.13368915010243654,
+      "test_loss": 0.3583308607339859,
+      "test_accuracy": 84.5
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.018064792018849404,
+      "test_loss": 0.3185850104689598,
+      "test_accuracy": 94.5
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.007451730453176424,
+      "test_loss": 0.37756410881876945,
+      "test_accuracy": 94.5
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.002550908193516079,
+      "test_loss": 0.44282413959503175,
+      "test_accuracy": 90.5
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.0037669399948208593,
+      "test_loss": 0.37944471107795835,
+      "test_accuracy": 92.5
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0012049511991790497,
+      "test_loss": 0.38636973943561315,
+      "test_accuracy": 95.0
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.001529889296143665,
+      "test_loss": 0.4138966631144285,
+      "test_accuracy": 95.0
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.0006255389216676122,
+      "test_loss": 0.4172422017529607,
+      "test_accuracy": 94.5
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.0004354842824795924,
+      "test_loss": 0.4304746896866709,
+      "test_accuracy": 93.5
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.00039681821215708623,
+      "test_loss": 0.44940704755485056,
+      "test_accuracy": 94.5
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.00038328132024616934,
+      "test_loss": 0.4564963774383068,
+      "test_accuracy": 93.0
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.00023028841798804933,
+      "test_loss": 0.46248275705613195,
+      "test_accuracy": 95.0
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.00011173736164892034,
+      "test_loss": 0.4636669443687424,
+      "test_accuracy": 94.5
+    }
+  ],
+  "onnx_path": "results/gatekeeper_fp32.onnx"
+}

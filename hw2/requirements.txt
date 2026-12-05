@@ -1,0 +1,5 @@
+# Raspberry Pi 4 venv for HW2 profiling (profile_onnx_runtime.py)
+# Requires Python >= 3.10 (the script uses `int | None` type hints and str.removesuffix)
+numpy>=1.24
+onnxruntime>=1.17
+tokenizers>=0.15
