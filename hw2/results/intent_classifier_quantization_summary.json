@@ -1,0 +1,9 @@
+{
+    "fp32_accuracy": 68.5,
+    "selected_variant": "FP32",
+    "optimized_model": "/content/ecai-project/hw2/results/intent_classifier_opt.onnx",
+    "optimized_accuracy": 68.5,
+    "optimized_delta_pp": 0.0,
+    "optimized_size_mb": 57.566968,
+    "optimized_colab_median_latency_ms": 3.732428500001106
+}
