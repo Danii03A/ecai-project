@@ -1,0 +1,68 @@
+{
+    "model": "intent_gather4_matmul4.onnx",
+    "median_model_latency_ms": 15.762,
+    "std_model_latency_ms": 3.219,
+    "ort_arena_bytes": 4310060.0,
+    "model_size_bytes": 8865980,
+    "model_size_mb": 8.86598,
+    "text": "turn off the cloud upload",
+    "repeat": 100,
+    "all_models": [
+        {
+            "model": "intent_classifier_fp32.onnx",
+            "median_model_latency_ms": 18.831,
+            "std_model_latency_ms": 4.125,
+            "ort_arena_bytes": 20172624.0,
+            "model_size_bytes": 57566968,
+            "model_size_mb": 57.566968
+        },
+        {
+            "model": "intent_dynamic_int8.onnx",
+            "median_model_latency_ms": 15.141,
+            "std_model_latency_ms": 10.299,
+            "ort_arena_bytes": 6005862.0,
+            "model_size_bytes": 43690290,
+            "model_size_mb": 43.69029
+        },
+        {
+            "model": "intent_static_int8.onnx",
+            "median_model_latency_ms": 20.485,
+            "std_model_latency_ms": 9.279,
+            "ort_arena_bytes": 6006161.0,
+            "model_size_bytes": 43808592,
+            "model_size_mb": 43.808592
+        },
+        {
+            "model": "intent_matmul_int4.onnx",
+            "median_model_latency_ms": 15.836,
+            "std_model_latency_ms": 6.096,
+            "ort_arena_bytes": 4310036.0,
+            "model_size_bytes": 42384081,
+            "model_size_mb": 42.384081
+        },
+        {
+            "model": "intent_gather_int4_only.onnx",
+            "median_model_latency_ms": 18.606,
+            "std_model_latency_ms": 8.675,
+            "ort_arena_bytes": 20172648.0,
+            "model_size_bytes": 24090708,
+            "model_size_mb": 24.090708
+        },
+        {
+            "model": "intent_gather4_matmul4.onnx",
+            "median_model_latency_ms": 15.762,
+            "std_model_latency_ms": 3.219,
+            "ort_arena_bytes": 4310060.0,
+            "model_size_bytes": 8865980,
+            "model_size_mb": 8.86598
+        },
+        {
+            "model": "intent_gather4_dynamic8.onnx",
+            "median_model_latency_ms": 15.011,
+            "std_model_latency_ms": 4.9,
+            "ort_arena_bytes": 6005886.0,
+            "model_size_bytes": 10172212,
+            "model_size_mb": 10.172212
+        }
+    ]
+}
